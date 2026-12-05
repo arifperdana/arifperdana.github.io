@@ -16,14 +16,6 @@ My academic work has been published in journals like *Information & Management*,
 
 On the professional side, I've trained more than 700 professionals from over 150 organizations in Singapore and Indonesia, including Intellectual Property Office Singapore, OCBC Singapore, HP Singapore, the Singapore Ministry of Defence, and Indonesia's Ministry of Finance, Indonesia's Financial Service Authority, Bank National Indonesia, Indonesia Re, and IDSurvey, through workshops, executive coaching, and consulting. I help organizations translate complex technologies into practical, strategic solutions that drive performance and build future-ready capabilities.
 
-Call for Papers
-======
-Oxford Intersections managed by Oxford University Press invites academics to submit their relevant papers related to [News, Journalism, and Trust in the Age of Generative AI](https://academic.oup.com/intersections/pages/social-media).
-
-PhD Opportunities
-======
-PhD Scholarship Opportunity in AI related areas. Joint Supervision from the University of Sussex and Monash University. Please see [here](https://wearepal.ai/jobs/monash) for details.
-
 Research Featured in the Media and Institutional Webpages
 ======
 
