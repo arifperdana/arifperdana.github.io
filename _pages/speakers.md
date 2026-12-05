@@ -55,8 +55,8 @@ In these speeches, I discussed digital transformation and AI implementation in f
 * Speaker: **Data Governance: The Foundation of Data Protection and Privacy in the Digital Era.** _Universitas AKPRIND Indonesia, Yogyakarta (Webinar)_, 27 September 2024.
 * Focus Group Discussion Facilitator: **AI-Powered Policy Analytics.** _Center for Special Issues Policy Strategy and Data Analysis, Ministry of Foreign Affairs, Jakarta, Indonesia_, 12 September 2024.
 * Focus Group Discussion Facilitator: **Leveraging AI Based Policy Analytics to Enhance Policy Processes.** _Ministry of Finance of the Republic of Indonesia, Fiscal Policy Agency, Center for Regional and Bilateral Policy, Jakarta, Indonesia_, 28 August 2024.
-* Speaker: **Navigating the Intersection of Technology, Generative AI, Equity, and Quality in Higher Education: Challenges and Opportunities for the Future.** _Edu_, Vate 2024, Jakarta, Indonesia, 23 August 2024.
-* Panel Discussant: **Data Governance and Knowledge Management in Insurance Industry.** _Indonesia Re International_, Conference 2024, Jakarta, Indonesia, 24 July 2024.
+* Speaker: **Navigating the Intersection of Technology, Generative AI, Equity, and Quality in Higher Education: Challenges and Opportunities for the Future.** _EduVate 2024, Jakarta, Indonesia_, 23 August 2024.
+* Panel Discussant: **Data Governance and Knowledge Management in Insurance Industry.** _Indonesia Re International Conference 2024, Jakarta, Indonesia_, 24 July 2024.
 * Speaker: **Blockchain Applications Driving Accounting Sector Transformation.** _OJK Institute Webinar Series_, 11 July 2024. (The highest online participants with 4,000 attendance).
 * Speaker: **Harnessing Generative AI in the Accounting Profession: Experiences from the Field and Educational Insights.** _Data Analytics Special Interest Group Meeting, AFAANZ Conference, Auckland, New Zealand_, 1 July 2024.
 * Workshop: **Responsible Use of AI in Higher Education, Indonesia.** _STIA LAN, Jakarta, Indonesia_, 13 June 2024.
@@ -83,7 +83,7 @@ In these speeches, I discussed digital transformation and AI implementation in f
 * Podcast: **Universitas Negeri Semarang TV: AI in Finance.** _Universitas Negeri Semarang_, 15 September 2023.
 * Guest Lecture: **Crafting the Future: Generative AI's Role in Education and Business.** _Faculty of Economics and Business, Universitas Negeri Semarang_, 15 September 2023.
 * Guest Lecture: **Digital Trustkeepers: Accountants' Role in Ethical AI and Sustainable Digital Strategies.** _Petra Christian University, Surabaya_, 12 September 2023.
-* Invited Speaker: **Behind the Digital Veil: The AI Revolution and the Synthetic Media Dilemma.** _National Anti-Fraud_, Conference 2023, Surabaya, 14 September.
+* Invited Speaker: **Behind the Digital Veil: The AI Revolution and the Synthetic Media Dilemma.** _National Anti-Fraud Conference 2023, Surabaya_, 14 September 2023.
 * Invited Speaker: **Technology and Innovation in Indonesia.** _Monash Australia MBA Visit to Indonesia_, 6 September 2023.
 * Workshop Facilitator: **Teaching with Cases and Case Teaching Publications.** _Universitas Muhammadiyah Yogyakarta_, 27 May 2023.
 * Podcast: **BSI terkena serangan siber: pentingnya tata kelola data yang baik bagi perusahaan.** _The Conversation Indonesia_, 16 May 2023.
@@ -101,11 +101,11 @@ In these speeches, I discussed digital transformation and AI implementation in f
 * Invited Speaker: **Leveraging Technology and Data for Environmental, Social, and Governance (ESG).** _Indonesian Institute of Management Accountants, Jakarta (Hybrid)_, 25 November 2022.
 * Invited Speaker: **Decentralized Finance: How It Is Shaking Up the Existing Finance Industry.** _CPA Australia in Indonesia Seminar, Jakarta (Hybrid)_, 23 November 2022.
 * Invited Speaker: **Polarization and technology-fueled disinformation: steps to disengage and tackle misleading web content.** _Expert Roundtable, International Forum on Digital and Democracy, Rome (Hybrid)_, 17 November 2022.
-* Invited Speaker: **Equitable Partnerships.** _QS Higher Ed Summit: Asia_, Pacific 2022, Jakarta, Indonesia, 9 November 2022.
+* Invited Speaker: **Equitable Partnerships.** _QS Higher Ed Summit: Asia Pacific 2022, Jakarta, Indonesia_, 9 November 2022.
 * Invited Speaker: **Digital Finance for Financial Inclusion.** _The 2nd International Conference on Business and Economics, Universitas Pattimura_, 15 October 2022.
 * Invited Speaker: **Data Science: Turning Data into Actionable Insights.** _Universitas Islam Bandung_, 13 October 2022.
 * Invited Speaker: **Data Analytics: Analysing and Managing Business Data for Actionable Insight.** _Universitas Islam Negeri Alauddin, Makassar_, 13 October 2022.
-* Invited Speaker: **Blockchain and the Accounting Profession: Threats or Opportunities.** _ASA_, Festival 2022, Universitas Prasetya Mulya, 24 September 2022.
+* Invited Speaker: **Blockchain and the Accounting Profession: Threats or Opportunities.** _ASA Festival 2022, Universitas Prasetya Mulya_, 24 September 2022.
 * Invited Speaker and Panelist: **AI and Humans: Maximising Benefits and Minimising Risks.** _T20/G20 International Conference, Bali_, 5 September 2022.
 * Guest Speaker: **Integrating Data Science and Analytics into Business and Management Curriculum.** _FEB UIN Jakarta_, 27 July 2022.
 * Guest Speaker: **Innovations and the Future of Blockchain in the Financial Sector.** _Digital & Technology Talk Series - BNI Corporate University_, 19 July 2022.
