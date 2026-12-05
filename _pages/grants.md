@@ -12,7 +12,7 @@ Across the last decade, my research program has grown into a coherent and influe
 
 * Institute of Management Accountants Research Foundation 2026, Monash University (Co-PI). Research Team: Professor W. Eric Lee. **Configurations of Control: Organizational Pathways to Responsible AI Governance in Management Accounting**. Amount: USD 19,000 (Aug 2026 to Aug 2027).
 
-* The Incubator 2026 - Boost Window, Monash University (PI). Research Team: Professor Monica Whitty, Dr. Andrea Deppeler, Dr. Lay Ki Soon, Dr. Erza Aminanto. **A Socio-Technical Framework for Fortifying Digital Financial Ecosystems**. Amount: AUD 75,000 (Nov 2025 to Nov 2026).
+* The Incubator 2026 - Boost Window, Monash University (PI). Research Team: Professor Monica Whitty, Dr. Andreas Deppeler, Dr. Lay Ki Soon, Dr. Erza Aminanto. **A Socio-Technical Framework for Fortifying Digital Financial Ecosystems**. Amount: AUD 75,000 (Nov 2025 to Nov 2026).
 
 * Monash Data Future Institute (MDFI) (Co-PI). Research Team: Dr Matteo Bonotti, Dr Nazirul Hazim Khalim, Dr Sarah Goodwin, Associate Professor Ika Idris, Associate Professor Derry Wijaya, Dr. Bayu Anggorojati, Dr Luthfi Adam. **ASEAN Disinformation Index: Analysing and Mitigating the Impact of Malicious Information on Democracy in Southeast Asia**. Amount: AUD 47,500 (July 2024 to July 2025).
 
